@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "description": "AI subscription price checker CLI and MCP server (ChatGPT Plus, Claude Pro, Gemini). Data: shukaplanet.com; maintainer also sells its own Plus top-up, disclosed in output.",
+  "homepage": "https://shukaplanet.com/developers/mcp/",
+  "license": "MIT",
+  "url": "https://github.com/xwdeshenghuo/shuka-price/archive/refs/tags/v0.1.0.tar.gz",
+  "hash": "847d0479d54d5e296fb9206590dc1b7e5b9f92a4b344433fc21bd8b06ba848a3",
+  "extract_dir": "shuka-price-0.1.0",
+  "depends": "nodejs",
+  "bin": [
+    [
+      "bin\\shuka-price.js",
+      "shuka-price"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/xwdeshenghuo/shuka-price"
+  },
+  "autoupdate": {
+    "url": "https://github.com/xwdeshenghuo/shuka-price/archive/refs/tags/v$version.tar.gz"
+  }
+}
